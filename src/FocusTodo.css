@@ -1,0 +1,97 @@
+body {
+  background-color: lavender;
+  font-family: system-ui, sans-serif;
+}
+
+.todo-wrapper {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: mintcream;
+  border-radius: 12px;
+}
+
+h1 {
+  color: darkslateblue;
+}
+
+.tagline {
+  color: slategray;
+  margin-bottom: 20px;
+}
+
+.todo-form input,
+.todo-form textarea {
+  width: 100%;
+  margin-bottom: 10px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid lightgray;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: mediumslateblue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: slateblue;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.task-list li {
+  display: flex;
+  gap: 10px;
+  background-color: aliceblue;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.task-content span {
+  font-size: 12px;
+  color: gray;
+}
+
+.done {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  background-color: #f0f0f0;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.edit-btn:hover {
+  background-color: #ffc107;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #a71d2a;
+}
